@@ -1,0 +1,19 @@
+/*------ Banner Start ------*/
+
+.banner-part {
+    @apply flex justify-between items-center pb-[100px]
+}
+.banner-texts h1 {
+    @apply font-poppins font-semibold text-[64px] leading-normal text-black w-[437px] mb-[38px]
+}
+.banner-texts p {
+    @apply font-poppins font-normal text-[22px] leading-normal text-black w-[531px] mb-[101px]
+}
+.banner-texts .button a {
+    @apply px-[91px] py-[25px] rounded-[10px] bg-black font-poppins font-semibold text-[24px] leading-normal text-white transition-all duration-300
+}
+.banner-texts .button a:hover {
+    @apply bg-white text-black border-[2px] border-black
+}
+
+/*------ Banner End ------*/

@@ -1,0 +1,31 @@
+/*------ Collections Start ------*/
+
+.collections-area {
+    @apply pb-[95px]
+}
+.collections-texts {
+    @apply flex flex-col items-center
+}
+.collections-texts h1 {
+    @apply font-frank-ruhl-libre font-bold text-[64px] leading-normal text-black mb-[41px]
+}
+.collections-texts p {
+    @apply font-poppins font-normal text-[24px] leading-normal text-black mb-[40px]
+}
+.collections-imges {
+    @apply flex justify-between
+}
+.collections-imges .img-part {
+    @apply relative scale-100 transition-all duration-300
+}
+.collections-imges .img-part a {
+    @apply w-[315.45px] h-[57.13px] rounded-[20px] bg-white text-black font-poppins font-normal text-[24px] leading-normal flex justify-center items-center absolute top-[305px] left-[20px] transition-all duration-300
+}
+.collections-imges .img-part a:hover {
+    @apply bg-[#bfbfbf] text-white
+}
+.collections-imges .img-part:hover {
+    @apply scale-110
+}
+
+/*------ Collections End ------*/

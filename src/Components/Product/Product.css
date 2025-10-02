@@ -1,0 +1,49 @@
+/*------ Product CSS Start ------*/
+
+.product-area {
+    @apply flex justify-between items-center
+}
+.product {
+    @apply bg-forthly pt-[35px] pb-[192px]
+}
+.product-texts h2 {
+    @apply font-frank-ruhl-libre font-bold text-[64px] leading-normal text-white w-[315px]
+}
+.product-texts p {
+    @apply font-frank-ruhl-libre font-bold text-[24px] leading-normal text-white mt-[43px] mb-[65px] w-[437px]
+}
+.button a {
+    @apply px-[100px] py-[25px] rounded-[10px] bg-black font-poppins font-semibold text-[24px] leading-normal text-white transition-all duration-300
+}
+.button a:hover {
+    @apply bg-forthly text-black border-[1px] border-black
+}
+.product-review {
+    @apply flex gap-[31px]
+}
+.product-review .product-part {
+    @apply scale-100 transition-all duration-300 cursor-pointer
+}
+.product-review .product-part:hover {
+    @apply scale-105
+}
+.product-text {
+    @apply w-[366px] pb-[9px] pt-[14px] bg-white pl-[22px]
+}
+.product-text .star {
+    @apply flex gap-[8px] text-[#FFAF37] mb-[11px]
+}
+.product-text h3 {
+    @apply font-poppins font-semibold text-[22px] leading-normal
+}
+.product-text .price {
+    @apply flex gap-[55.75px]
+}
+.product-text .price h5 {
+    @apply font-poppins font-normal text-[24px] leading-normal text-[#c4c4c4]
+}
+.product-text .price h4 {
+    @apply font-poppins font-normal text-[24px] leading-normal
+}
+
+/*------ Product CSS End ------*/

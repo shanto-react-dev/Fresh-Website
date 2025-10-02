@@ -1,0 +1,25 @@
+/*------ Header Start ------*/
+
+.header-area {
+    @apply flex items-center justify-between pt-[52px] pb-[112px]
+}
+.header-menu ul {
+    @apply flex gap-[59px]
+}
+.header-menu ul li a {
+    @apply font-poppins font-semibold text-[24px] leading-normal text-black transition-all duration-300
+}
+.header-menu ul li a:hover {
+    @apply text-primary
+}
+.header-button {
+    @apply flex gap-[10px]
+}
+.header-button a {
+    @apply pt-[10px] pb-[11px] pl-[28px] pr-[27px] border-[1px] rounded-[10px] border-secondary font-poppins font-semibold text-[24px] leading-normal text-black transition-all duration-300
+}
+.header-button a:hover {
+    @apply bg-primary
+}
+
+/*------ Header End ------*/
