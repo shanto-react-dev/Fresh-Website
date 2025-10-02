@@ -17,15 +17,15 @@ const Collections = () => {
                         </div>
                         <div className="collections-imges">
                             <div className="img-part">
-                                <img src="../public/Img/collection_1.png" alt="sweats" /> 
+                                <img src="/Img/collection_1.png" alt="sweats" /> 
                                 <Link to={'/'}>Sweater</Link>                
                             </div>
                             <div className="img-part">
-                                <img src="../public/Img/collection_2.png" alt="sweats" /> 
+                                <img src="/Img/collection_2.png" alt="sweats" /> 
                                 <Link to={'/'}>Jeans</Link>                
                             </div>
                             <div className="img-part">
-                                <img src="../public/Img/collection_3.png" alt="sweats" /> 
+                                <img src="/Img/collection_3.png" alt="sweats" /> 
                                 <Link to={'/'}>Baskets</Link>                
                             </div>
                         </div>

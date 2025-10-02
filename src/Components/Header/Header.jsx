@@ -12,7 +12,7 @@ const Header = () => {
           <div className="container">
             <div className="header-area">
               <div className="header-logo">
-                <img src="../public/Img/logo.png" alt="logo" />
+                <img src="/Img/logo.png" alt="logo" />
               </div>
               <div className="header-menu">
                 <ul>

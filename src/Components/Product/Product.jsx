@@ -23,7 +23,7 @@ const Product = () => {
                         <div className="product-review">
                             <div className="product-part">
                                 <div className="product-img">
-                                    <img src="../public/Img/footer_img_1.png" alt="Footer Img" />
+                                    <img src="/Img/footer_img_1.png" alt="Footer Img" />
                                 </div>
                                 <div className="product-text">
                                     <div className="star">
@@ -42,7 +42,7 @@ const Product = () => {
                             </div>                       
                             <div className="product-part">
                                 <div className="product-img">
-                                    <img src="../public/Img/footer_img_2.png" alt="Footer Img" />
+                                    <img src="/Img/footer_img_2.png" alt="Footer Img" />
                                 </div>
                                 <div className="product-text">
                                     <div className="star">

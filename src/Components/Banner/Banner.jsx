@@ -19,7 +19,7 @@ const Banner = () => {
                 </div>
               </div>
               <div className="banner-img">
-                <img src="../public/Img/banner.png" alt="banner" />
+                <img src="/Img/banner.png" alt="banner" />
               </div>
             </div>
           </div>

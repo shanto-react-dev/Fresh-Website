@@ -12,7 +12,7 @@ const Fashion = () => {
                 <div className="container">
                     <div className="fashion-area">
                         <div className="fashion-img">
-                            <img src="../public/Img/fashion.png" alt="fashion" />
+                            <img src="/Img/fashion.png" alt="fashion" />
                         </div>
                         <div className="fashion-texts">
                             <h1>Best Fashion Since 2010</h1>
